@@ -1,0 +1,5 @@
+{
+  "name": "ShopEase",
+  "description": "A modern, responsive mini E-Commerce store featuring product filtering, a dynamic cart system, and persistent local storage.",
+  "requestFramePermissions": []
+}
